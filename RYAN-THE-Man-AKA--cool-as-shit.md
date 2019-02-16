@@ -1,0 +1,2 @@
+Welcome to the to-cool-Ryan wiki!
+So I found my way into this site not having a clue what I'm looking at but it's for the well informed people that knows computers and soft ware well..  its interesting  ..   smart people  my curiosity drives my interest.. Rock on guys. It's all pretty cool and I might know little more I lead on some times around this stuff but.  I have super smart hackers have full control of my account so I'm stuck like that but I like watching.   
